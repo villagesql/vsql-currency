@@ -1,0 +1,10 @@
+{
+  "name": "vsql_currency",
+  "label": "vsql_currency",
+  "version": "0.0.2",
+  "description": "ISO 4217 currency-code type for VillageSQL (Rust port of adjust/pg-currency)",
+  "maturity": "dev",
+  "license": "GPL-2.0",
+  "author": "Dominic <dominic@villagesql.com>",
+  "build_model": "cargo"
+}
